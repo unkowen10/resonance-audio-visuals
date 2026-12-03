@@ -296,7 +296,7 @@ addEventListener("pointermove", e => { pointer.x = e.clientX/innerWidth*2-1; poi
 function resize(){
   const w = innerWidth, h = innerHeight, dpr = Math.min(devicePixelRatio||1, 2);
   renderer.setPixelRatio(dpr); renderer.setSize(w,h,false); U.uPx.value = dpr * h/ (h>w?900:760) * 1.0 * 100/ (h>w?100:100);
-  camera.aspect = w/h; camera.updateProjectionMatrix(); camZ = Math.max(6.4, 5.6/camera.aspect);
+  camera.aspect = w/h; camera.updateProjectionMatrix(); camZ = Math.max(6.4, 6.3/camera.aspect);
 }
 let camZ = 7; addEventListener("resize", () => { resize(); sizeDock(); }); resize();
 function sizeDock(){ const d = $(".dock"); if (d) document.documentElement.style.setProperty("--dockh", d.offsetHeight+"px"); }

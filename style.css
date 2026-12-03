@@ -1,5 +1,5 @@
 @font-face{font-family:"AlanSans";src:url("fonts/AlanSans-Variable.ttf") format("truetype");font-weight:300 900;font-display:swap}
-@font-face{font-family:"KAAlNaskh";src:url("fonts/KAAlNaskhPro-Regular.ttf") format("truetype");font-display:swap}
+@font-face{font-family:"KAAlNaskh";src:url("fonts/KAAlNaskhPro-Regular.ttf") format("truetype");font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF,U+060C,U+061B,U+061F}
 @font-face{font-family:"KOMission";src:url("fonts/KOMission-Black.otf") format("opentype");font-weight:900;font-display:swap}
 @font-face{font-family:"Tajarib";src:url("fonts/Tajarib-Black.otf") format("opentype");font-weight:900;font-display:swap}
 :root{--bg:#07070d;--fg:#f4f2ff;--mute:rgba(244,242,255,.62);--a:#7c5cff;--b:#22d3ee;--c:#ff4fa3;--bass:0;
@@ -87,4 +87,4 @@ body:not(.intro) .marquee{opacity:0}
 .track span{display:inline-flex;align-items:center;gap:.5em;padding-inline-end:.5em}
 .track i{width:.28em;height:.28em;border-radius:50%;background:var(--a);opacity:.7}
 @keyframes mq{to{transform:translateX(-50%)}}
-html[dir=rtl] .group button,html[dir=rtl] .m b,html[dir=rtl] .sens,html[dir=rtl] .status{font-size:14px}html[dir=rtl] .note{font-size:15px}
+html[dir=rtl] .group button,html[dir=rtl] .m b,html[dir=rtl] .sens,html[dir=rtl] .status,html[dir=rtl] .pill{font-size:16px}html[dir=rtl] .note,html[dir=rtl] .card p{font-size:17px}html[dir=rtl] .lead{font-size:20px}html[dir=rtl] .btn{font-size:18px}html[dir=rtl] .eyebrow{font-size:17px}
