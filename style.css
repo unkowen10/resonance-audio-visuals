@@ -80,3 +80,11 @@ input[type=range]::-moz-range-thumb{width:18px;height:18px;border-radius:50%;bac
 }
 @media (max-height:640px) and (max-width:700px){h1{font-size:30px}.lead{margin-bottom:14px}.note{margin-top:12px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.marquee{position:fixed;inset-inline:0;bottom:max(22px,env(safe-area-inset-bottom));overflow:hidden;z-index:2;pointer-events:none;transition:opacity .5s;-webkit-mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(90deg,transparent,#000 15%,#000 85%,transparent)}
+body:not(.intro) .marquee{opacity:0}
+.track{display:flex;width:max-content;animation:mq 38s linear infinite;font-family:var(--head);font-weight:900;font-size:clamp(38px,7vw,84px);line-height:1.5;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.22);white-space:nowrap}
+.track span{display:inline-flex;align-items:center;gap:.5em;padding-inline-end:.5em}
+.track i{width:.28em;height:.28em;border-radius:50%;background:var(--a);opacity:.7}
+@keyframes mq{to{transform:translateX(-50%)}}
+html[dir=rtl] .group button,html[dir=rtl] .m b,html[dir=rtl] .sens,html[dir=rtl] .status{font-size:14px}html[dir=rtl] .note{font-size:15px}

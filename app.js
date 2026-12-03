@@ -26,6 +26,9 @@ let statusKey = null, statusArg = "";
 function applyLang(){
   document.documentElement.lang = lang; document.documentElement.dir = lang==="ar"?"rtl":"ltr";
   document.querySelectorAll("[data-i18n]").forEach(e => { e.textContent = T[lang][e.dataset.i18n]; });
+  const words=[T[lang].m0,T[lang].m1,T[lang].m2,T[lang].bass,T[lang].mid,T[lang].high];
+  const one=words.map(w=>`<span>${w}<i></i></span>`).join("");
+  $("#track").innerHTML=one+one+one+one;
   setStatus(statusKey, statusArg); sizeDock();
 }
 function setStatus(k, arg=""){ statusKey=k; statusArg=arg; $("#status").textContent = k ? T[lang][k]+arg : ""; }
